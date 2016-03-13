@@ -1,8 +1,10 @@
 This WIKI is where you can learn more about Typeplate and how to use it in your projects.
 
-- **Markup Patterns**
 - **$Variables**
+  - [_typeplate-vars.scss](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-vars.scss)
 - **@functions**
+  - [Context Calculator](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-functions.scss#L1-L9)
+  - [Measure Margin](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-functions.scss#L12-L27)
 - **@mixins**
   - *Hyphens*
   ```scss
@@ -20,4 +22,3 @@ This WIKI is where you can learn more about Typeplate and how to use it in your 
   ```scss
     dl { @include typl8-definition-list-style([lining][,dictionary-style]); }
   ```
-- **Misc Examples**
