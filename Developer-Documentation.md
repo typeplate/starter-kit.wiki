@@ -1,24 +1,26 @@
 This WIKI is where you can learn more about Typeplate and how to use it in your projects.
 
-- **$Variables**
+- **$Variables & Config**
   - [_typeplate-vars.scss](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-vars.scss)
-- **@functions**
+- **Author @functions**
   - [Context Calculator](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-functions.scss#L1-L9)
   - [Measure Margin](https://github.com/typeplate/starter-kit/blob/master/scss/_typeplate-functions.scss#L12-L27)
-- **@mixins**
-  - *Hyphens*
+- **Author @mixins**
+  - *Font Size Adjust*
   ```scss
-    body { @include typl8-hyphens([ none | manual | auto ]); }
-  ```
-  - *Small Caps *
-  ```scss
-    abbr { @include typl8-smallcaps([$color][, $font-weight]); }
+    body { @include typl8-font-size-adjust([none | <number>]); }
   ```
   - *Ampersand*
   ```scss
     p { @include typl8-ampersand([$fontfamily...]); }
   ```
-  - *Definitions*
+- **Author Utilities**
+  - *Drop Cap*
   ```scss
-    dl { @include typl8-definition-list-style([lining][,dictionary-style]); }
+    p.typl8-drop-cap
+  ```
+  - *Dictionary Styles*
+  ```scss
+    dl.typl8-dictionary-style
+    dl.typl8-lining
   ```
