@@ -10,10 +10,6 @@ This WIKI is where you can learn more about Typeplate and how to use it in your 
   ```scss
     body { @include typl8-font-size-adjust([none | <number>]); }
   ```
-  - *Ampersand*
-  ```scss
-    p { @include typl8-ampersand([$fontfamily...]); }
-  ```
 - **Author Utilities**
   - *Drop Cap*
   ```scss
